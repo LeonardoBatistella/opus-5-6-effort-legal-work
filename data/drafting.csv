@@ -1,0 +1,69 @@
+unit,kind,arm,rep,claude_raw,claude_adjusted,codex
+P1,full,high,1,4,4,3
+P1,full,high,2,4,4,3
+P1,full,max,1,5,5,4
+P1,full,max,2,4,4,2
+P1,full,opus-5.5 max,1,4,4,2
+P1,full,xhigh,1,4,4,3
+P1,full,xhigh,2,4,4,3
+P2,full,high,1,4,4,3
+P2,full,high,2,5,5,3
+P2,full,max,1,4,4,3
+P2,full,max,2,3,3,3
+P2,full,xhigh,1,5,5,3
+P2,full,xhigh,2,4,4,3
+P3,full,high,1,4,4,4
+P3,full,high,2,3,3,2
+P3,full,max,1,4,4,3
+P3,full,max,2,2,2,2
+P3,full,xhigh,1,4,4,2
+P3,full,xhigh,2,4,4,3
+P4,full,high,1,4,4,3
+P4,full,high,2,2,2,2
+P4,full,max,1,2,2,2
+P4,full,max,2,3,3,3
+P4,full,xhigh,1,4,4,2
+P4,full,xhigh,2,2,2,2
+P5,excerpt,high,1,4,4,4
+P5,excerpt,high,2,4,4,5
+P5,excerpt,high+question,1,5,5,4
+P5,excerpt,high+question,2,3,3,3
+P5,excerpt,max,1,4,4,4
+P5,excerpt,max,2,5,4,2
+P5,excerpt,max+question,1,4,4,3
+P5,excerpt,max+question,2,5,5,4
+P5,excerpt,medium,1,3,3,2
+P5,excerpt,medium,2,2,2,2
+P5,excerpt,opus-5.5 high,1,2,2,2
+P5,excerpt,opus-5.5 high,2,2,2,2
+P5,excerpt,opus-5.5 max,1,4,4,3
+P5,excerpt,opus-5.5 max,2,4,4,4
+P5,excerpt,xhigh,1,5,5,4
+P5,excerpt,xhigh,2,4,4,4
+P5,excerpt,xhigh+question,1,4,4,3
+P5,excerpt,xhigh+question,2,3,3,3
+P6,excerpt,high,1,2,2,4
+P6,excerpt,high,2,2,2,2
+P6,excerpt,high+question,1,4,4,4
+P6,excerpt,high+question,2,4,4,4
+P6,excerpt,max,1,2,2,2
+P6,excerpt,max,2,2,2,3
+P6,excerpt,max+question,1,2,2,2
+P6,excerpt,max+question,2,2,2,2
+P6,excerpt,medium,1,3,3,3
+P6,excerpt,medium,2,2,2,3
+P6,excerpt,opus-5.5 high,1,4,4,3
+P6,excerpt,opus-5.5 high,2,3,3,3
+P6,excerpt,opus-5.5 max,1,2,2,2
+P6,excerpt,opus-5.5 max,2,4,4,2
+P6,excerpt,xhigh,1,4,4,4
+P6,excerpt,xhigh,2,4,4,3
+P6,excerpt,xhigh+question,1,4,4,4
+P6,excerpt,xhigh+question,2,4,4,3
+P7,full,high,1,4,4,3
+P7,full,high,2,5,5,3
+P7,full,max,1,4,4,3
+P7,full,max,2,4,4,3
+P7,full,opus-5.5 max,1,2,2,2
+P7,full,xhigh,1,4,2,2
+P7,full,xhigh,2,4,4,4

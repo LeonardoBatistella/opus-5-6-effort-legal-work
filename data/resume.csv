@@ -1,0 +1,89 @@
+unit,arm,rep,items_kept,items_total
+C1,high,1,20,21
+C1,high,2,17,21
+C1,high+reminder,1,20,21
+C1,high+reminder,2,19,21
+C1,max,1,18,21
+C1,max,2,19,21
+C1,medium,1,19,21
+C1,medium,2,19,21
+C1,opus-5.5 max,1,19,21
+C1,xhigh,1,20,21
+C1,xhigh,2,18,21
+C2,high,1,24,29
+C2,high,2,25,29
+C2,high+reminder,1,27,29
+C2,high+reminder,2,28,29
+C2,max,1,27,29
+C2,max,2,27,29
+C2,medium,1,25,29
+C2,medium,2,24,29
+C2,opus-5.5 max,1,24,29
+C2,xhigh,1,27,29
+C2,xhigh,2,24,29
+C3,high,1,25,26
+C3,high,2,25,26
+C3,high+reminder,1,26,26
+C3,high+reminder,2,25,26
+C3,max,1,26,26
+C3,max,2,26,26
+C3,medium,1,26,26
+C3,medium,2,26,26
+C3,opus-5.5 max,1,25,26
+C3,xhigh,1,25,26
+C3,xhigh,2,25,26
+C4,high,1,13,14
+C4,high,2,14,14
+C4,high+reminder,1,13,14
+C4,high+reminder,2,13,14
+C4,max,1,14,14
+C4,max,2,14,14
+C4,medium,1,14,14
+C4,medium,2,14,14
+C4,opus-5.5 max,1,14,14
+C4,xhigh,1,14,14
+C4,xhigh,2,14,14
+C5,high,1,24,28
+C5,high,2,24,28
+C5,high+reminder,1,26,28
+C5,high+reminder,2,27,28
+C5,max,1,26,28
+C5,max,2,27,28
+C5,medium,1,26,28
+C5,medium,2,27,28
+C5,opus-5.5 max,1,26,28
+C5,xhigh,1,23,28
+C5,xhigh,2,27,28
+C6,high,1,29,32
+C6,high,2,28,32
+C6,high+reminder,1,31,32
+C6,high+reminder,2,32,32
+C6,max,1,30,32
+C6,max,2,31,32
+C6,medium,1,29,32
+C6,medium,2,29,32
+C6,opus-5.5 max,1,31,32
+C6,xhigh,1,30,32
+C6,xhigh,2,30,32
+C7,high,1,25,35
+C7,high,2,28,35
+C7,high+reminder,1,27,35
+C7,high+reminder,2,29,35
+C7,max,1,32,35
+C7,max,2,29,35
+C7,medium,1,26,35
+C7,medium,2,25,35
+C7,opus-5.5 max,1,21,35
+C7,xhigh,1,26,35
+C7,xhigh,2,26,35
+C8,high,1,22,27
+C8,high,2,22,27
+C8,high+reminder,1,23,27
+C8,high+reminder,2,26,27
+C8,max,1,26,27
+C8,max,2,25,27
+C8,medium,1,22,27
+C8,medium,2,22,27
+C8,opus-5.5 max,1,23,27
+C8,xhigh,1,23,27
+C8,xhigh,2,21,27
